@@ -1,0 +1,11 @@
+.aviso-archivo {
+    background: #333;
+    color: #fff;
+    font: 14px/1.5 Arial, sans-serif;
+    padding: 10px 15px;
+    text-align: center;
+}
+.aviso-archivo a {
+    color: #fff;
+    text-decoration: underline;
+}
