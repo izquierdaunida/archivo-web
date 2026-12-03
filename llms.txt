@@ -1,0 +1,27 @@
+# Archivo web de Izquierda Unida
+
+> Copia estática del sitio anterior de Izquierda Unida (izquierda-unida.es), con contenido publicado entre 1996 y abril de 2019. Se conserva como archivo histórico, sin actualizaciones.
+
+## Qué contiene
+
+- 11.353 entradas de actualidad (notas de prensa, comunicados, artículos) entre 1996 y 2019.
+- Documentos políticos, organizativos y electorales, estatutos y material de campaña.
+- 134 páginas de sección: organización, documentos, elecciones, campañas, galerías.
+
+## Cómo citar
+
+- Cada entrada tiene una URL estable con el ID original de Drupal: https://archivo.izquierdaunida.org/node/16883/
+- La fecha de publicación visible es la original.
+- El contenido se publica bajo licencia CC BY-NC-SA 3.0 (ver pie de página).
+
+## Secciones principales
+
+- [Portada](https://archivo.izquierdaunida.org/)
+- [Actualidad](https://archivo.izquierdaunida.org/actualidad/)
+- [Documentos](https://archivo.izquierdaunida.org/documentos/)
+- [La organización](https://archivo.izquierdaunida.org/laorganizacion/)
+
+## Recursos
+
+- [Sitemap](https://archivo.izquierdaunida.org/sitemap.xml)
+- [Web actual](https://izquierdaunida.org/)

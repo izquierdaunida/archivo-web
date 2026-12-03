@@ -1,0 +1,14 @@
+# Archivo web de Izquierda Unida (1996-2019)
+# https://archivo.izquierdaunida.org
+
+User-agent: *
+Allow: /
+
+# Paginaciones y vistas duplicadas
+Disallow: /*index@page=
+Disallow: /portada/
+Disallow: /print/
+Disallow: /printmail/
+Disallow: /printpdf/
+
+Sitemap: https://archivo.izquierdaunida.org/sitemap.xml

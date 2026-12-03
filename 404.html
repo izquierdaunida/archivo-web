@@ -1,20 +1,39 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Página no encontrada - Izquierda Unida</title>
-    <head>
-      <link rel="shortcut icon" href="sites/default/themes/iutheme/favicon.ico" type="image/x-icon" />
-      <link type="text/css" rel="stylesheet" media="all" href="sites/default/files/css/css_8a6d25a75b6538ef8de11bb018d55774.css" />
-      <link type="text/css" rel="stylesheet" media="print" href="sites/default/files/css/css_5f20cecaeca2867a84f512e74422594f.css" />
-  </head>
-  <body>
-    <main style="text-align: center; padding: 100px 20px;">
-      <h1>Página no encontrada</h1>
-      <p>La página que buscas no existe o no está disponible.</p>
-      <a href="index.html">Volver a la página de inicio</a>
-    </main>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Página no encontrada — Archivo web de Izquierda Unida</title>
+  <link rel="icon" href="/sites/default/themes/iutheme/favicon.ico">
+  <link rel="stylesheet" href="/sites/default/files/css/css_8a6d25a75b6538ef8de11bb018d55774.css">
+  <link rel="stylesheet" href="/sites/default/files/css/aviso-archivo.css">
+  <script>
+    (function () {
+      var m = location.pathname.match(/^\/(?:print|printpdf|printmail)\/(\d+)\/?$/);
+      if (m) { location.replace('/node/' + m[1] + '/'); return; }
+      var q = new URLSearchParams(location.search).get('q');
+      if (q) {
+        var n = q.match(/^node\/(\d+)$/);
+        if (n) { location.replace('/node/' + n[1] + '/'); }
+      }
+    })();
+  </script>
+</head>
+<body class="sidebar-right">
+  <div class="aviso-archivo">Estás visitando la página web antigua de <a href="https://izquierdaunida.org/">izquierdaunida.org</a></div>
+  <main style="max-width:760px;margin:80px auto;padding:0 20px;font-family:Georgia,serif;line-height:1.6;">
+    <h1>Página no encontrada</h1>
+    <p>La dirección <code id="u"></code> no existe en este archivo.</p>
+    <p>Puede que el enlace original apuntara a una página que nunca se archivó, o que la URL esté incompleta.</p>
+    <ul>
+      <li><a href="/">Portada del archivo</a></li>
+      <li><a href="/actualidad/">Actualidad (1996–2019)</a></li>
+      <li><a href="/documentos/">Documentos</a></li>
+      <li><a href="https://izquierdaunida.org/">Web actual de Izquierda Unida</a></li>
+    </ul>
+    <p>Si venías de un enlace <code>/print/…</code>, te redirigimos automáticamente a la entrada correspondiente.</p>
+    <script>document.getElementById('u').textContent = location.pathname;</script>
+  </main>
+</body>
 </html>
